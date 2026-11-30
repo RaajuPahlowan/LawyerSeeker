@@ -1,6 +1,6 @@
 ## About
 
-**Job Seeker** is a native iOS application built entirely with **SwiftUI**, designed to help users in Bangladesh easily find and hire lawyers based on their legal needs.
+**Lawyer Seeker** is a native iOS application built entirely with **SwiftUI**, designed to help users in Bangladesh easily find and hire lawyers based on their legal needs.
 
 Whether someone needs a lawyer for property disputes, family law, corporate matters, or general legal consultation, Job Seeker bridges the gap between clients and legal professionals, making legal help more accessible across Bangladesh.
 
